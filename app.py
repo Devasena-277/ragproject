@@ -108,5 +108,5 @@ def main():
             st.success("PDFs processed and indexed successfully!")
 
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     main()
